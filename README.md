@@ -12,6 +12,14 @@ Local ear-training practice for recognizing diatonic chords in tonal context.
 - Configurable drill count, sequence length, allowed degrees, and optional diatonic sevenths
 - Persistent local stats in SQLite
 
+## Work In Progress
+
+- Additional instruments, especially guitar and sustained strings
+- Non-diatonic chord vocabulary
+- More chord extensions beyond diatonic sevenths
+- Inversions
+- Broader harmonic movement, including future support for modulation
+
 ## Requirements
 
 - Python 3.12+

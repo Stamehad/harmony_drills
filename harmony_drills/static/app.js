@@ -317,6 +317,7 @@ async function submitAnswers(answers) {
         playAudio("sequence");
       }
     } else if (result.status === "completed") {
+      stopAudio();
       state.session = null;
       state.exercise = null;
       state.bootstrap.aggregateStats = result.aggregateStats;
@@ -396,6 +397,7 @@ function togglePause() {
 
 async function finishSession() {
   try {
+    stopAudio();
     const result = await request("/api/finish", {
       method: "POST",
       body: JSON.stringify({}),
